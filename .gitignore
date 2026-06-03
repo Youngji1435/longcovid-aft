@@ -1,0 +1,27 @@
+# =====================================================================
+# DATA — patient-level data are PROTECTED HEALTH INFORMATION.
+# Never commit the raw or derived data sets.
+# =====================================================================
+data/*.rds
+data/*.xlsx
+data/*.csv
+data/derived/
+!data/README.md
+
+# Reproduced outputs (regenerate by running the scripts)
+outputs/figures/*
+outputs/tables/*
+!outputs/figures/.gitkeep
+!outputs/tables/.gitkeep
+
+# R / RStudio
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+*.Rproj.bak
+
+# OS
+.DS_Store
+Thumbs.db
+~$*
